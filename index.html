@@ -96,7 +96,7 @@
     </style>
 
     <!-- Script del visor KeyShotXR -->
-    <script type="text/javascript" src="KeyShotXR.js"></script>
+    <script type="text/javascript" src="keyshotxr.js"></script>
 
     <script type="text/javascript">
       var keyshotXR;
@@ -123,7 +123,7 @@
         var downloadOnInteraction = false;
         var imageExtension = "jpg";
         var showLoading = true;
-        var loadingIcon = "XR_cursor.gif";
+        var loadingIcon = "xr_cursor.gif";
         var allowFullscreen = true;
         var uReverse = false;
         var vReverse = false;
@@ -163,6 +163,8 @@
 
       window.onload = function() {
         initKeyShotXR();
+        const hint = document.getElementById("overlayHint");
+        if (hint) hint.style.display = "block";
       };
     </script>
   </head>
